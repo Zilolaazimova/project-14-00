@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Test Page</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="top-bar">
+        <div class="logo">logo</div>
+        <div class="homes">
+            <span>home</span>
+            <span>home</span>
+            <span>home</span>
+            <span>home</span>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div id="hello-word">hello word</div>
+        <div class="gulis">
+            guli guli guli guli guli guli guli guli guli guli
+        </div>
+    </div>
+</body>
+<script>
+    const hello = document.getElementById('hello-word');
+    let moved = false;
+
+    hello.addEventListener('click', () => {
+        if (!moved) {
+            hello.style.transform = 'translateX(100px)';
+        } else {
+            hello.style.transform = 'translateX(0)';
+        }
+        moved = !moved;
+    });
+</script>
+</html>
